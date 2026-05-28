@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orchestrate the Future</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <header>
+        <h1>Orchestrate the Future. 從一問一答，到多 Agent 協奏曲。</h1>
+    </header>
+
+    <section id="calculator">
+        <h2>痛點計算器</h2>
+        <input type="range" id="pain-slider" min="0" max="100" value="50">
+        <p>浪費的工時: <span id="pain-value">50</span>%</p>
+    </section>
+
+    <section id="simulator">
+        <h2>工作流模擬器</h2>
+        <div id="canvas">
+            <!-- SVG paths and nodes here -->
+        </div>
+        <div id="controls">
+            <button id="start-btn">開始模擬</button>
+        </div>
+        <div id="console"></div>
+    </section>
+
+    <section id="footer">
+        <div class="code-block">
+            <pre><code>// Architecture Schema Here</code></pre>
+            <button onclick="copyCode()">一鍵複製</button>
+        </div>
+        <a href="https://grenade.tw/blog/claude-skills-github-2026/">Skill 學習資源</a>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>

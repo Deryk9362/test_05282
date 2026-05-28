@@ -1,0 +1,23 @@
+body {
+    background: radial-gradient(circle at center, #0C081E, #06040A);
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.background-glow {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: -1;
+    filter: blur(130px);
+    /* Add glowing blobs */
+}
+
+.code-block {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+}
